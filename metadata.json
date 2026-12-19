@@ -1,0 +1,6 @@
+{
+  "name": "Smart Campus Care IU",
+  "description": "Complaint management and campus care portal for students and administration of Indrashil University.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
